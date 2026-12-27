@@ -67,12 +67,14 @@
 
       <h1>CapyCoach</h1>
 <div class="card-meta"><span class="card-date">May 2026</span><span class="difficulty difficulty-hard" title="Difficulty 8 out of 10">Difficulty <strong>8</strong>/10</span></div>
-<div class="tags"><span class="tag tag-type tag-software">Software</span><span class="tag tag-skill">OnShape</span><span class="tag tag-skill">Java</span><span class="tag tag-skill">Motor Control</span><span class="tag tag-skill">Simulation</span><span class="tag tag-skill">PhotonVision</span></div>
+<div class="tags"><span class="tag tag-type tag-software">Software</span><span class="tag tag-skill">Python</span><span class="tag tag-skill">Firebase</span><span class="tag tag-skill">Flutter</span><span class="tag tag-skill">MediaPipe</span><span class="tag tag-skill">Pytorch</span><span class="tag tag-skill">ElevenLabs</span></div>
 
 <div class="carousel">
-  <div class="carousel-track"><figure class="carousel-slide"><img src="/assets/projects/capycoach/01.jpg" alt="CapyCoach" loading="lazy"></figure>
-<figure class="carousel-slide"><img src="/assets/projects/capycoach/02.jpg" alt="CapyCoach" loading="lazy"></figure>
+  <div class="carousel-track"><figure class="carousel-slide"><img src="/assets/projects/capycoach/01.jpeg" alt="CapyCoach" loading="lazy"></figure>
+<figure class="carousel-slide"><img src="/assets/projects/capycoach/02.jpeg" alt="CapyCoach" loading="lazy"></figure>
 <figure class="carousel-slide"><img src="/assets/projects/capycoach/03.jpg" alt="CapyCoach" loading="lazy"></figure>
+<figure class="carousel-slide"><img src="/assets/projects/capycoach/04.jpg" alt="CapyCoach" loading="lazy"></figure>
+<figure class="carousel-slide"><img src="/assets/projects/capycoach/05.jpg" alt="CapyCoach" loading="lazy"></figure>
 </div><button class="carousel-btn carousel-prev" aria-label="Previous" type="button">&#8249;</button>
   <button class="carousel-btn carousel-next" aria-label="Next" type="button">&#8250;</button>
   <div class="carousel-dots"></div></div>
@@ -102,9 +104,27 @@
 })();
 </script>
 
-<p>What it is, what problem it solves, and what you built.</p>
+<p>CapyCoach was my app submission for the HackDavis 2026 hackathon at UC Davis. It helps lifters train with more awareness by using a camera feed to analyze exercise form, count reps, provide coaching feedback, save workout history, and turn progress into a small capybara reward loop.</p>
 
-<p><strong>Code:</strong> <a href="https://github.com/UCSP-Education-Program/Maxwell_Charlie">GitHub repo</a></p>
+<p>The core pipeline runs on a Flask backend that receives video frames from the Flutter mobile app. We use MediaPipe Pose Landmarker to extract 33 body keypoints per frame. Then our analyzer:</p>
+
+<p>(1) Process a state machine (for example, standing vs squatting, up vs down) to detect rep boundaries</p>
+
+<p>(2) Buffers the landmark trajectory for each rep</p>
+
+<p>(3) Determines geometric features at the deepest frame: knee angle for depth, hip-shoulder-knee for torso lean, descent and ascent timing for tempo</p>
+
+<p>(4) Send structured rep data to Claude, which generates short voice feedback</p>
+
+<p>(5) Speaks the feedback through ElevenLabs TTS on the phone</p>
+
+<p>The Flutter frontend handles auth (Firebase), workout selection, the capybara progression system, session summaries, and stats history.</p>
+
+<p>Our app won the best interdisciplinary project track award out of dozens of college-student-developed projects.</p>
+
+<p><strong>DevPost Link:</strong> <a href="https://devpost.com/software/liftcoach">CapyCoach DevPost</a></p>
+
+<p><strong>Code:</strong> <a href="https://github.com/MaxwellTTan20/CapyCoach">GitHub repo</a></p>
 
 
 

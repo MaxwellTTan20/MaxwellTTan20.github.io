@@ -22,7 +22,7 @@ Here are some of my current + past projects:
   <label class="filter-group">Status
     <select data-filter="status">
       <option value="all">All</option>
-      <option value="current">Current</option>
+      <option value="current">Ongoing</option>
       <option value="past">Past</option>
     </select>
   </label>
@@ -46,7 +46,7 @@ Here are some of my current + past projects:
   {% for f in cfiles %}{% if "|.jpg|.jpeg|.png|.gif|.webp|.svg|.avif|" contains f.extname %}{% unless cover %}{% assign cover = f.path %}{% endunless %}{% endif %}{% endfor %}
   {% assign types = project.type | join: "," | downcase | split: "," | join: " " %}
   <a class="project-card" href="{{ project.url | relative_url }}" data-types="{{ types }}" data-status="{{ project.status | downcase }}" data-date="{{ project.date | date: '%s' }}" data-difficulty="{{ project.difficulty }}">
-    {% if project.status %}<span class="status-badge status-{{ project.status | downcase }}">{{ project.status | capitalize }} Project</span>{% endif %}
+    {% if project.status %}<span class="status-badge status-{{ project.status | downcase }}">{% if project.status == "current" %}Ongoing{% else %}{{ project.status | capitalize }}{% endif %} Project</span>{% endif %}
     {% if cover %}<img src="{{ cover | relative_url }}" alt="{{ project.title }}">{% endif %}
     <div class="card-body">
       <h3>{{ project.title }}</h3>
