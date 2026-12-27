@@ -9,4 +9,6 @@ difficulty: 3       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
 skills: [Microcontrollers, Soldering, Python]
 ---
 
-What it is, what problem it solves, and what you built.
+I, and many others around the world, have fallen in love with the mesmorizing movement of a spinning vinyl record giving life to our favorite album arts. Wishing to explore the intersection between technology and art in this project, I sought to capture that feeling through a wall-mounted LED display. A microcontroller is connected to an RGB matrix and an audio amplifier, allowing me to listen to my favorite album while admiring its spinning motion. I hope this project will be a starting point for future art displays that take advantage of the natural beauty of STEM and technology.
+
+**Code:** [GitHub repo](https://github.com/MaxwellTTan20/Vinyl-Poster/tree/main)

@@ -17,4 +17,4 @@ skills: [Fusion, 3D Printing, Microcontrollers, Soldering, Python]
 
 What it is, what problem it solves, and what you built.
 
-**Code:** [GitHub repo](https://github.com/MaxwellTTan20)
+**Code:** [GitHub repo](https://github.com/UCSP-Education-Program/Maxwell_Charlie)

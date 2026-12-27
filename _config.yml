@@ -16,3 +16,10 @@ sidebar_links:
   - label: "BONUS: My Photography Portfolio!"
     icon: camera
     url: https://maxwelltan.org/
+
+
+# Files that are not part of the published site
+exclude:
+  - serve.sh
+  - dev-server.mjs
+  - _originals

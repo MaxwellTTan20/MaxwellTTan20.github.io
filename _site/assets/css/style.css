@@ -631,7 +631,7 @@ body {
 }
 
 .card-body h3 {
-  margin: 0 0 6px;
+  margin: 0 0 10px;
   font-size: 1.1em;
 }
 
@@ -755,7 +755,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin: -2px 0 8px;
+  margin: 0 0 8px;
 }
 
 .card-date {

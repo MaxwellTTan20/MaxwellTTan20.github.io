@@ -10,4 +10,8 @@ difficulty: 4       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
 skills: [Microcontrollers, Soldering, Python, 3D Printing, Fusion 360]
 ---
 
-What it is, what problem it solves, and what you built.
+The Doctor's Alarm serves a list of functions: (1) Waking up the user with an excruciatingly annoying song, (2) forcing the user to correctly answer a series of MCAT-prep questions to turn off said song, (3) displaying a collection of memorabilia photos when inactive. 
+
+As a Christmas present to my pre-med roommate, the project needed to serve a all the functions of a standard alarm, including a clock, microcontroller, buttons, dials, and speaker.
+
+**Code:** [GitHub repo](https://github.com/MaxwellTTan20/Doctors-Alarm)

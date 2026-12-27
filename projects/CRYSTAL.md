@@ -15,6 +15,8 @@ skills: [Fusion, 3D Printing, Microcontrollers, Soldering, Python]
 #     caption: Demo video
 ---
 
-What it is, what problem it solves, and what you built.
+As part of the UChicago Space Program's Instrumentation Division, QRYSTAL studies how stratospheric radiation affects rare-earth-doped crystals for future space-based quantum memories. The NASA HASP payload has been accepted for the 2027 flight.
 
-**Code:** [GitHub repo](https://github.com/MaxwellTTan20)
+Mechanical/electrical design as well as software/telemetry will begin in January 2027. I will likely be heavily involved on the software side, but will also contribute to hardware design.
+
+**Project Website:** [UCSP CRYSTAL](https://www.uchicagospaceprogram.org/qrystal)
