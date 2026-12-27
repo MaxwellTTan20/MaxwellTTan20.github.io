@@ -1,3 +1,18 @@
 theme: jekyll-theme-minimal
-title: Maxwell's Portfolio
-description: My portfolio of all current + past academic projects!
+title: Maxwell Tan
+description: STEM/Engineering projects in software and hardware
+
+# ---- Sidebar ----
+profile_pic: /assets/images/sidebar/profile-pic.jpeg
+
+# >>> PUT YOUR LINKS HERE (replace each url). Icons available: linkedin, instagram, camera
+sidebar_links:
+  - label: LinkedIn
+    icon: linkedin
+    url: https://www.linkedin.com/in/maxwell-tan-810116252/
+  - label: Instagram
+    icon: instagram
+    url: https://www.instagram.com/mixxlto/
+  - label: "BONUS: My Photography Portfolio!"
+    icon: camera
+    url: https://maxwelltan.org/
