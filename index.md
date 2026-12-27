@@ -5,7 +5,7 @@ title: Maxwell Tan
 
 # My Portfolio
 
-Hi there! My name is Maxwell, and I'm an undergrad at UChicago studying Physics & Computer Science. I have experience in both software and hardware, and I'm excited to apply my skills to quantum science, aerospace, and robotics in the long-term.
+Hey there! My name is Maxwell, and I'm an undergrad at UChicago studying Physics & Computer Science. I have experience in both software and hardware, and I'm excited to apply my skills to quantum science, aerospace, and robotics in the long-term.
 
 Here are some of my current + past projects:
 
