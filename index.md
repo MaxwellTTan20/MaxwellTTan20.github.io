@@ -28,6 +28,7 @@ Here are some of my current + past projects:
   </label>
   <label class="filter-group">Sort by
     <select data-filter="sort">
+      <option value="rel-desc" selected>Relevance: most relevant first</option>
       <option value="date-desc">Date: newest first</option>
       <option value="date-asc">Date: oldest first</option>
       <option value="diff-desc">Difficulty: hardest first</option>
@@ -45,11 +46,11 @@ Here are some of my current + past projects:
   {% assign cfiles = site.static_files | where_exp: "f", "f.path contains cprefix" | sort: "path" %}
   {% for f in cfiles %}{% if "|.jpg|.jpeg|.png|.gif|.webp|.svg|.avif|" contains f.extname %}{% unless cover %}{% assign cover = f.path %}{% endunless %}{% endif %}{% endfor %}
   {% assign types = project.type | join: "," | downcase | split: "," | join: " " %}
-  <a class="project-card" href="{{ project.url | relative_url }}" data-types="{{ types }}" data-status="{{ project.status | downcase }}" data-date="{{ project.date | date: '%s' }}" data-difficulty="{{ project.difficulty }}">
-    {% if project.status %}<span class="status-badge status-{{ project.status | downcase }}">{% if project.status == "current" %}Ongoing{% else %}{{ project.status | capitalize }}{% endif %} Project</span>{% endif %}
+  <a class="project-card" href="{{ project.url | relative_url }}" data-types="{{ types }}" data-status="{{ project.status | downcase }}" data-date="{{ project.date | date: '%s' }}" data-difficulty="{{ project.difficulty }}" data-relevance="{{ project.relevance }}">
     {% if cover %}<img src="{{ cover | relative_url }}" alt="{{ project.title }}">{% endif %}
     <div class="card-body">
       <h3>{{ project.title }}</h3>
+      {% if project.status %}<span class="status-badge status-{{ project.status | downcase }}">{% if project.status == "current" %}Ongoing{% else %}{{ project.status | capitalize }}{% endif %} Project</span>{% endif %}
       <div class="card-meta">
         {% if project.date %}<span class="card-date">{{ project.date | date: "%B %Y" }}</span>{% endif %}
         {% include difficulty.html value=project.difficulty %}
@@ -64,7 +65,7 @@ Here are some of my current + past projects:
 
 <script>
 (function () {
-  var sel = { type: 'all', status: 'all', sort: 'date-desc' };
+  var sel = { type: 'all', status: 'all', sort: 'rel-desc' };
   var grid = document.querySelector('.project-grid');
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.project-card'));
   // value used for sorting; projects missing it always sort last
@@ -74,7 +75,7 @@ Here are some of my current + past projects:
   }
   function sortCards() {
     var parts = sel.sort.split('-');
-    var field = parts[0] === 'date' ? 'date' : 'difficulty';
+    var field = { date: 'date', diff: 'difficulty', rel: 'relevance' }[parts[0]];
     var dir = parts[1] === 'asc' ? 1 : -1;
     cards.sort(function (a, b) {
       var x = key(a, field), y = key(b, field);
@@ -103,5 +104,8 @@ Here are some of my current + past projects:
       apply();
     });
   });
+  // Apply the starting selections (default sort = relevance) on page load
+  document.querySelectorAll('.filters select').forEach(function (el) { sel[el.dataset.filter] = el.value; });
+  apply();
 })();
 </script>

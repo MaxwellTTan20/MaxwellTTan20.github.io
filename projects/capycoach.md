@@ -7,6 +7,7 @@ status: past      # current or past
 date: 2026-05-01  # only month + year are shown
 difficulty: 8       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
 skills: [Python, Firebase, Flutter, MediaPipe, Pytorch, ElevenLabs]
+relevance: 7
 ---
 
 CapyCoach was my app submission for the HackDavis 2026 hackathon at UC Davis. It helps lifters train with more awareness by using a camera feed to analyze exercise form, count reps, provide coaching feedback, save workout history, and turn progress into a small capybara reward loop. 

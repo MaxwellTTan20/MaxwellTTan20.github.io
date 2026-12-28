@@ -7,6 +7,7 @@ status: current   # current or past
 date: 2026-10-01  # only month + year are shown
 difficulty: 5       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
 skills: [Fusion, 3D Printing, Microcontrollers, Soldering, Python]
+relevance: 9
 # The gallery automatically includes every image/video in assets/projects/my-first-project/
 # (in filename order, so prefix names like 01-, 02-). To add YouTube videos or captioned
 # extras, list them here (they appear after the folder's files):

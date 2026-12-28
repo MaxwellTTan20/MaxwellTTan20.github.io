@@ -35,7 +35,7 @@ body { font-family: "Helvetica Neue", Arial, sans-serif; }
 
 /* Status badge (top corner of card) + date */
 .project-card { position: relative; }
-.status-badge { position: absolute; top: 10px; right: 10px; z-index: 1; font-size: .7em; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; color: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.status-badge { display: inline-block; margin: -4px 0 8px; font-size: .7em; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; color: #fff; }
 .status-current { background: #1e9e5a; }
 .status-past { background: #8a8f98; }
 .card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; }
@@ -68,3 +68,15 @@ body { font-family: "Helvetica Neue", Arial, sans-serif; }
 .sidebar-links a { display: inline-flex; align-items: center; gap: 8px; color: #555; font-weight: 500; }
 .sidebar-links a:hover { color: #376adf; }
 .sidebar-links .icon { flex: none; }
+
+.sidebar-details { margin: 16px 0; }
+.sidebar-details summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; list-style: none; cursor: pointer; user-select: none; padding: 8px 12px; background: #376adf; color: #fff; font-size: .85em; font-weight: 600; border-radius: 8px; }
+.sidebar-details summary::-webkit-details-marker { display: none; }
+.sidebar-details summary::after { content: ""; flex: none; width: 7px; height: 7px; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg) translateY(-2px); transition: transform .15s; }
+.sidebar-details[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.sidebar-details summary:hover { background: #2a55b8; }
+.sidebar-note { margin: 8px 0 0; padding: 12px 14px; background: #eef2fb; border: 1px solid #c9d6f5; border-left: 4px solid #376adf; border-radius: 8px; color: #2a4fa8; font-size: .85em; line-height: 1.5; }
+
+/* Credit line flows at the end of the sidebar (instead of being pinned to the bottom, where it covered the note) */
+header footer { position: static; float: none; width: auto; margin-top: 18px; }
+@media (min-width: 961px) { header { max-height: calc(100vh - 40px); overflow-y: auto; } }

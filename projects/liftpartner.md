@@ -7,6 +7,7 @@ status: current      # current or past
 date: 2026-06-01  # only month + year are shown
 difficulty: 7       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
 skills: [Python, Firebase, Vite, three.js]
+relevance: 6
 ---
 
 LiftPartner is a mobile startup prototype founded on science-first workout-tracking. The innovative     centerpiece is a 3D body model built from primitive geometry where every muscle is colored on a gray-red scale based on how much volume the user put into it. This unique interface is present in monthly tracking, workout logging, and historical data analysis. 
