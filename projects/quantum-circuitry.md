@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Quantum Echo Circuit
-summary: A classical algorithm that simulates 36-qubit quantum circuits employing statevector, MPS, and Pauli-Path strategies.
+summary: A classical algorithm that simulates 36-qubit quantum circuits using statevector, MPS, and Pauli-Path algorithmic strategies.
 type: [Software]   # any of: Hardware, Software
 status: past      # current or past
 date: 2026-11-01  # only month + year are shown
