@@ -1,6 +1,6 @@
 ---
 layout: project
-title: CRYSTAL
+title: QRYSTAL
 summary: A passive, low-power payload that will fly praseodymium and erbium-doped yttrium oxide crystals on the HASP balloon platform for post-flight laboratory analysis. 
 type: [Hardware, Software]   # any of: Hardware, Software
 status: current   # current or past
