@@ -6,7 +6,7 @@ type: [Software]   # any of: Hardware, Software
 status: current      # current or past
 date: 2026-06-01  # only month + year are shown
 difficulty: 7       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
-skills: [Python, Firebase, Vite, three.js]
+skills: [Python, Firebase, Vite, three.js, Flutter, Figma]
 relevance: 6
 ---
 

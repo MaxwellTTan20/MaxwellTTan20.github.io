@@ -6,7 +6,7 @@ type: [Software]   # any of: Hardware, Software
 status: past      # current or past
 date: 2026-05-01  # only month + year are shown
 difficulty: 8       # 1-10 (1-3 green, 4-7 orange, 8-10 red)
-skills: [Python, Firebase, Flutter, MediaPipe, Pytorch, ElevenLabs]
+skills: [Python, Firebase, Flutter, MediaPipe, Pytorch, ElevenLabs, Figma]
 relevance: 7
 ---
 
